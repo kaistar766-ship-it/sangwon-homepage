@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>상원정밀 | 산업용 기계 설계·제작 · 금형·치공구 · 정밀판금 · MCT · 특수용접</title>
+<title>상원정밀 | 청주 산업용 기계·지그·치공구 제작 · 금형 · 정밀판금 · MCT · 특수용접</title>
 <meta name="description" content="충북 청주 정밀가공 전문업체 상원정밀 — 기계기구, 금형, 치공구, 제관용접, 정밀판금, MCT, 알루미늄·동 특수용접. 2005년 설립. 전화 043-235-1204">
 <meta name="theme-color" content="#0a1628">
 <meta property="og:type" content="website">
@@ -399,7 +399,7 @@ section[id]{scroll-margin-top:calc(var(--header-h) - 8px)}
     <div class="container hero-content">
       <p class="eyebrow">Sangwon Precision · Since 2005</p>
       <h1 class="hero-title">정밀함은<br><em>경험</em>에서 나옵니다</h1>
-      <p class="hero-lead">기계기구, 금형, 치공구, 제관용접, 정밀판금, MCT. 2005년 설립 이래 오랜 경력의 베테랑들이 직접 만듭니다.</p>
+      <p class="hero-lead">충북 청주 산업용 기계·지그·치공구 제작 전문. 기계기구, 금형, 제관용접, 정밀판금, MCT. 2005년 설립 이래 오랜 경력의 베테랑들이 직접 만듭니다.</p>
       <div class="hero-actions">
         <a class="btn btn-gold" href="tel:0432351204"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 3.5h3l1.6 4.2-2.1 1.4a11.5 11.5 0 0 0 6.9 6.9l1.4-2.1 4.2 1.6v3a2 2 0 0 1-2 2A16.5 16.5 0 0 1 3.5 5.5a2 2 0 0 1 2-2z"/></svg>전화 상담 <strong>043-235-1204</strong></a>
         <a class="btn btn-ghost" href="#products">제품 보기 <span class="arrow">→</span></a>
@@ -505,7 +505,7 @@ section[id]{scroll-margin-top:calc(var(--header-h) - 8px)}
           <p class="eyebrow">Products <span class="ko">제품·제작 사례</span></p>
           <h2 class="title">직접 만든 제품들</h2>
         </div>
-        <p class="section-desc">가공 기계부터 도장걸이, 성형품, 반도체 장비 부품까지 상원정밀의 제작 사례를 분야별로 모았습니다. 사진을 누르면 크게 볼 수 있어요.</p>
+        <p class="section-desc">가공 기계, 페인트(도장)걸이, 성형품, 환봉 가공, 반도체 장비 부품, 전기·전자 제어, 용접 구조물, 커넥터 검사지그까지 상원정밀의 제작 사례를 분야별로 모았습니다. 사진을 누르면 크게 볼 수 있어요.</p>
       </div>
       <div class="tabs" id="tabs" role="tablist" aria-label="제품 분야"></div>
       <p class="cat-meta" id="catMeta"></p>
@@ -691,7 +691,7 @@ section[id]{scroll-margin-top:calc(var(--header-h) - 8px)}
     const c = G.cats[cur], list = photos(cur);
     catMeta.textContent = c.en;
     grid.setAttribute('aria-labelledby', 'tab-' + cur);
-    grid.innerHTML = list.slice(0, shown).map((p, i) => '<button class="tile" type="button" data-i="' + i + '" aria-label="' + esc(c.name) + ' 사진 ' + (i + 1) + ' 크게 보기"><img src="' + p.thumb + '" alt="' + esc(c.name) + ' 제작 사례 ' + (i + 1) + '" loading="lazy" decoding="async"></button>').join('');
+    grid.innerHTML = list.slice(0, shown).map((p, i) => '<button class="tile" type="button" data-i="' + i + '" aria-label="' + esc(c.name) + ' 사진 ' + (i + 1) + ' 크게 보기"><img src="' + p.thumb + '" alt="상원정밀 ' + esc(c.name) + ' 제작 사례 ' + (i + 1) + '" loading="lazy" decoding="async"></button>').join('');
     const rest = list.length - shown;
     moreBtn.hidden = rest <= 0;
     moreBtn.textContent = '더 보기 (+' + Math.max(rest, 0) + ')';
