@@ -367,6 +367,11 @@ section[id]{scroll-margin-top:calc(var(--header-h) - 8px)}
 @media (max-width:640px){.lang{height:34px;padding:0 9px;gap:4px;letter-spacing:.06em}.lang svg{width:12px;height:12px}.header-tools{gap:6px}.site-header .brand-en{letter-spacing:.02em}}
 @media (max-width:400px){.site-header .brand-en{font-size:8px;letter-spacing:0}}
 @media (max-width:380px){.site-header .brand-en{display:none}}
+.cta-dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;padding:11px 18px;border:1px solid rgba(201,169,110,.6);color:#fff;text-decoration:none;font-size:14px;font-weight:600;transition:background .25s,border-color .25s}
+.cta-dl:hover{background:rgba(201,169,110,.14);border-color:var(--gold)}
+.cta-dl svg{width:16px;height:16px;color:var(--gold)}
+.cta-dl small{font-size:11px;font-weight:500;color:rgba(255,255,255,.55);letter-spacing:.04em}
+.fb-links{display:inline-flex;gap:22px}
 .toast{position:fixed;left:50%;bottom:32px;z-index:95;transform:translate(-50%,16px);padding:12px 20px;background:var(--navy-900);color:#fff;font-size:14px;border:1px solid rgba(201,169,110,.45);border-radius:2px;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 
@@ -631,6 +636,7 @@ section[id]{scroll-margin-top:calc(var(--header-h) - 8px)}
         <p class="eyebrow">Contact</p>
         <h2 class="cta-title">Have a project in mind?</h2>
         <p class="sub">Tell us about the machine or part you need. Call or email us — weekdays 08:30 – 17:30 (KST).</p>
+        <a class="cta-dl" href="/sangwon-precision-company-profile.pdf" download="Sangwon_Precision_Company_Profile_KR.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Company profile <small>PDF · Korean · 2MB</small></a>
       </div>
       <a class="cta-phone" href="tel:0432351204" aria-label="Call +82-43-235-1204">
         <span class="label">TEL</span>
@@ -692,7 +698,7 @@ section[id]{scroll-margin-top:calc(var(--header-h) - 8px)}
     </div>
     <div class="footer-bottom">
       <p>© <span id="year">2026</span> SANGWON PRECISION MACHINERY CO. All rights reserved.</p>
-      <a href="#top">Back to top ↑</a>
+      <span class="fb-links"><a href="/sangwon-precision-company-profile.pdf" download="Sangwon_Precision_Company_Profile_KR.pdf">Company profile (PDF, Korean)</a><a href="#top">Back to top ↑</a></span>
     </div>
   </div>
 </footer>
@@ -928,7 +934,7 @@ section[id]{scroll-margin-top:calc(var(--header-h) - 8px)}
     mct: { q: 'MCT machining', k: ['mct', 'cnc', 'machining', 'milling', 'parts', 'semiconductor', 'mold', 'precision'],
       a: 'We machine parts precisely on our <strong>machining centers (MCT)</strong>.\nExamples include molds, fixture plates and semiconductor equipment parts.', acts: '<a href="#products" data-close data-cat="05">Semiconductor parts photos</a><a class="alt" href="#products" data-close data-cat="01">Machining photos</a>' },
     about: { q: 'About us', k: ['about', 'company', 'history', 'founded', 'since', 'who', 'experience'],
-      a: 'Sangwon Precision Machinery was founded in <strong>2005</strong> and moved to its current factory in Nami-myeon, Cheongju in 2015.\nOur experienced team designs and builds every job.', acts: '<a href="#about" data-close>About us</a><a class="alt" href="https://blog.naver.com/kaistar766" target="_blank" rel="noopener">Blog (Korean)</a>' },
+      a: 'Sangwon Precision Machinery was founded in <strong>2005</strong> and moved to its current factory in Nami-myeon, Cheongju in 2015.\nOur experienced team designs and builds every job.', acts: '<a href="/sangwon-precision-company-profile.pdf" download>Company profile (PDF, Korean)</a><a class="alt" href="#about" data-close>About us</a><a class="alt" href="https://blog.naver.com/kaistar766" target="_blank" rel="noopener">Blog (Korean)</a>' },
     contact: { q: 'Contact', k: ['contact', 'phone', 'call', 'number', 'fax', 'email', 'mail'],
       a: '· Phone <strong>+82-43-235-1204</strong>\n· Fax +82-43-265-1204\n· Email woori9828@naver.com', acts: MAIL + TEL.replace('<a ', '<a class="alt" ') }
   };

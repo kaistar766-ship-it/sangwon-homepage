@@ -366,6 +366,11 @@ section[id]{scroll-margin-top:calc(var(--header-h) - 8px)}
 @media (max-width:640px){.lang{height:34px;padding:0 9px;gap:4px;letter-spacing:.06em}.lang svg{width:12px;height:12px}.header-tools{gap:6px}.site-header .brand-en{letter-spacing:.02em}}
 @media (max-width:400px){.site-header .brand-en{font-size:8px;letter-spacing:0}}
 @media (max-width:380px){.site-header .brand-en{display:none}}
+.cta-dl{display:inline-flex;align-items:center;gap:8px;margin-top:22px;padding:11px 18px;border:1px solid rgba(201,169,110,.6);color:#fff;text-decoration:none;font-size:14px;font-weight:600;transition:background .25s,border-color .25s}
+.cta-dl:hover{background:rgba(201,169,110,.14);border-color:var(--gold)}
+.cta-dl svg{width:16px;height:16px;color:var(--gold)}
+.cta-dl small{font-size:11px;font-weight:500;color:rgba(255,255,255,.55);letter-spacing:.04em}
+.fb-links{display:inline-flex;gap:22px}
 .toast{position:fixed;left:50%;bottom:32px;z-index:95;transform:translate(-50%,16px);padding:12px 20px;background:var(--navy-900);color:#fff;font-size:14px;border:1px solid rgba(201,169,110,.45);border-radius:2px;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 
@@ -630,6 +635,7 @@ section[id]{scroll-margin-top:calc(var(--header-h) - 8px)}
         <p class="eyebrow">Contact <span class="ko" style="color:rgba(255,255,255,.55)">문의</span></p>
         <h2 class="cta-title">제작 상담이 필요하신가요?</h2>
         <p class="sub">필요한 기계나 부품이 있다면 전화로 편하게 상담하세요. 평일 08:30 – 17:30</p>
+        <a class="cta-dl" href="/sangwon-precision-company-profile.pdf" download="상원정밀_회사소개서.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>회사소개서 받기 <small>PDF · 2MB</small></a>
       </div>
       <a class="cta-phone" href="tel:0432351204" aria-label="전화 걸기 043-235-1204">
         <span class="label">TEL</span>
@@ -691,7 +697,7 @@ section[id]{scroll-margin-top:calc(var(--header-h) - 8px)}
     </div>
     <div class="footer-bottom">
       <p>© <span id="year">2026</span> 상원정밀 SANGWON PRECISION MACHINERY CO. All rights reserved.</p>
-      <a href="#top">맨 위로 ↑</a>
+      <span class="fb-links"><a href="/sangwon-precision-company-profile.pdf" download="상원정밀_회사소개서.pdf">회사소개서(PDF)</a><a href="#top">맨 위로 ↑</a></span>
     </div>
   </div>
 </footer>
@@ -928,7 +934,7 @@ section[id]{scroll-margin-top:calc(var(--header-h) - 8px)}
     mct: { q: 'MCT·부품 가공', k: ['mct', 'cnc', '가공', '머시닝', '부품', '반도체', '금형', '절삭', '밀링'],
       a: '<strong>MCT(머시닝센터)</strong>로 부품을 정밀하게 가공합니다.\n금형, 치공구 판, 반도체 장비 부품 등의 가공 사례가 있습니다.', acts: '<a href="#products" data-close data-cat="05">반도체 장비 부품 사진</a><a class="alt" href="#products" data-close data-cat="01">가공 사례 사진</a>' },
     about: { q: '회사 소개', k: ['회사', '소개', '설립', '역사', '연혁', '대표', '언제부터', '경력'],
-      a: '상원정밀은 <strong>2005년</strong>에 설립됐고, 2015년 지금의 청주 남이면 구암리로 본사 공장을 옮겼습니다.\n각 분야에서 오래 일한 기술진이 직접 설계하고 제작합니다.', acts: '<a href="#about" data-close>회사소개 보기</a><a class="alt" href="https://blog.naver.com/kaistar766" target="_blank" rel="noopener">블로그</a>' },
+      a: '상원정밀은 <strong>2005년</strong>에 설립됐고, 2015년 지금의 청주 남이면 구암리로 본사 공장을 옮겼습니다.\n각 분야에서 오래 일한 기술진이 직접 설계하고 제작합니다.', acts: '<a href="/sangwon-precision-company-profile.pdf" download>회사소개서 PDF</a><a class="alt" href="#about" data-close>회사소개 보기</a><a class="alt" href="https://blog.naver.com/kaistar766" target="_blank" rel="noopener">블로그</a>' },
     contact: { q: '연락처', k: ['연락', '전화', '번호', '팩스', 'fax', '이메일', '메일', '카톡', '카카오'],
       a: '· 전화 <strong>043-235-1204</strong>\n· 팩스 043-265-1204\n· 이메일 woori9828@naver.com', acts: TEL + MAIL }
   };
