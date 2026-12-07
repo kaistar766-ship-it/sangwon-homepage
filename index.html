@@ -796,6 +796,14 @@ section[id]{scroll-margin-top:calc(var(--header-h) - 8px)}
   renderTabs(); renderGrid();
 
 
+  /* back to top (works even where smooth anchor scrolling is unreliable) */
+  document.querySelectorAll('a[href="#top"]').forEach(a => a.addEventListener('click', e => {
+    e.preventDefault();
+    window.scrollTo({top: 0, behavior: reduce ? 'auto' : 'smooth'});
+    setTimeout(() => { if (window.scrollY > 0) window.scrollTo(0, 0); }, 1200);
+    if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+  }));
+
   /* copy address */
   const toastEl = document.querySelector('.toast'); let toastTimer;
   const toast = msg => { toastEl.textContent = msg; toastEl.classList.add('show'); clearTimeout(toastTimer); toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2200); };
