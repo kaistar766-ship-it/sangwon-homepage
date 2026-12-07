@@ -224,17 +224,6 @@ section[id]{scroll-margin-top:calc(var(--header-h) - 8px)}
 
 @media (min-width:861px){.tabs{flex-wrap:wrap;overflow:visible}}
 
-/* ---------- album ---------- */
-.album{background:var(--paper-2);padding:clamp(72px,9vw,120px) 0}
-.album-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px}
-.strip-nav{display:flex;gap:8px}
-.nav-btn{width:46px;height:46px;border-radius:50%;border:1px solid rgba(20,27,38,.2);background:transparent;cursor:pointer;font-size:17px;transition:background .25s,color .25s,border-color .25s}
-.nav-btn:hover{background:var(--navy-900);border-color:var(--navy-900);color:#fff}
-.strip{display:flex;gap:12px;margin-top:32px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:4px}
-.strip::-webkit-scrollbar{display:none}
-.shot{flex:none;width:clamp(180px,22vw,250px);aspect-ratio:1;padding:0;border:0;overflow:hidden;background:#e2ddd3;scroll-snap-align:start;cursor:zoom-in}
-.shot img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
-.shot:hover img{transform:scale(1.05)}
 
 /* ---------- cta (photo band) ---------- */
 .cta{position:relative;background:var(--navy-900) url("images/mct.jpg") 70% 50%/cover no-repeat;color:#fff;padding:clamp(72px,9vw,120px) 0;overflow:hidden}
@@ -421,7 +410,6 @@ section[id]{scroll-margin-top:calc(var(--header-h) - 8px)}
   .timeline li{padding:26px 0 24px;border-bottom:1px solid var(--line)}
 
   .section-head{flex-direction:column;align-items:flex-start;gap:16px}
-  .album-head{align-items:flex-end}
 
   .cta-inner{flex-direction:column;align-items:flex-start}
   .cta-phone{align-items:flex-start}
@@ -611,22 +599,6 @@ section[id]{scroll-margin-top:calc(var(--header-h) - 8px)}
     </div>
   </section>
 
-  <!-- ===== ALBUM ===== -->
-  <section class="album" id="album" aria-label="구성원 앨범">
-    <div class="container">
-      <div class="album-head" data-reveal>
-        <div>
-          <p class="eyebrow">Album</p>
-          <h2 class="title">구성원 앨범</h2>
-        </div>
-        <div class="strip-nav">
-          <button class="nav-btn" type="button" data-dir="-1" aria-label="이전 사진들">←</button>
-          <button class="nav-btn" type="button" data-dir="1" aria-label="다음 사진들">→</button>
-        </div>
-      </div>
-      <div class="strip" id="strip" tabindex="0" aria-label="구성원 앨범 사진 목록"></div>
-    </div>
-  </section>
 
   <!-- ===== CTA ===== -->
   <section class="cta" aria-label="전화 문의">
@@ -739,7 +711,7 @@ section[id]{scroll-margin-top:calc(var(--header-h) - 8px)}
 
 <script>
 {
-  const G = {"cats": [{"dir": "01_machining-machine", "name": "가공-기계", "en": "Machining · Machinery", "n": 27}, {"dir": "02_paint-hanger", "name": "페인트(도장)걸이", "en": "Paint Hangers", "n": 21}, {"dir": "03_formed-parts", "name": "성형품", "en": "Formed Parts", "n": 18}, {"dir": "04_round-bar", "name": "가공-환봉", "en": "Round Bar Work", "n": 16}, {"dir": "05_semiconductor-parts", "name": "반도체 장비 부품", "en": "Semiconductor Equipment Parts", "n": 12}, {"dir": "06_electrical-control", "name": "자동화 설비·제어", "en": "Automation & Control", "n": 6}, {"dir": "07_welded-structures", "name": "용접구조물", "en": "Welded Structures", "n": 15}, {"dir": "08_inspection-jig", "name": "검사구(컨넥터)", "en": "Inspection Jigs", "n": 10}], "album": {"dir": "album", "n": 13}};
+  const G = {"cats": [{"dir": "01_machining-machine", "name": "가공-기계", "en": "Machining · Machinery", "n": 27}, {"dir": "02_paint-hanger", "name": "페인트(도장)걸이", "en": "Paint Hangers", "n": 21}, {"dir": "03_formed-parts", "name": "성형품", "en": "Formed Parts", "n": 18}, {"dir": "04_round-bar", "name": "가공-환봉", "en": "Round Bar Work", "n": 16}, {"dir": "05_semiconductor-parts", "name": "반도체 장비 부품", "en": "Semiconductor Equipment Parts", "n": 12}, {"dir": "06_electrical-control", "name": "자동화 설비·제어", "en": "Automation & Control", "n": 6}, {"dir": "07_welded-structures", "name": "용접구조물", "en": "Welded Structures", "n": 15}, {"dir": "08_inspection-jig", "name": "검사구(컨넥터)", "en": "Inspection Jigs", "n": 10}]};
   const pad = n => String(n).padStart(2, '0');
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 
@@ -823,14 +795,6 @@ section[id]{scroll-margin-top:calc(var(--header-h) - 8px)}
   grid.addEventListener('click', e => { const t = e.target.closest('.tile'); if (t) openLB(photos(cur), +t.dataset.i, t); });
   renderTabs(); renderGrid();
 
-  /* album strip */
-  const strip = document.getElementById('strip');
-  const album = Array.from({length: G.album.n}, (_, i) => ({src: 'images/album/' + pad(i + 1) + '.jpg', cap: '구성원 앨범 · ' + (i + 1) + ' / ' + G.album.n}));
-  strip.innerHTML = album.map((p, i) => '<button class="shot" type="button" data-i="' + i + '" aria-label="구성원 앨범 사진 ' + (i + 1) + ' 크게 보기"><img src="' + p.src + '" alt="구성원 앨범 ' + (i + 1) + '" loading="lazy" decoding="async"></button>').join('');
-  strip.addEventListener('click', e => { const b = e.target.closest('.shot'); if (b) openLB(album, +b.dataset.i, b); });
-  const slide = d => strip.scrollBy({left: d * strip.clientWidth * .8, behavior: reduce ? 'auto' : 'smooth'});
-  document.querySelectorAll('.strip-nav .nav-btn').forEach(b => b.addEventListener('click', () => slide(+b.dataset.dir)));
-  strip.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); slide(1); } if (e.key === 'ArrowLeft') { e.preventDefault(); slide(-1); } });
 
   /* copy address */
   const toastEl = document.querySelector('.toast'); let toastTimer;
