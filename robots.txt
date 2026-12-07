@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://sangwon-precision.co.kr/sitemap.xml
+
+#DaumWebMasterTool:73622f824ab3ffc56418a69335f9e80a0c17f705820ffec22a4903a9b7b2cab0:bP4otEqnO6ueGvsUbhOWPQ==
