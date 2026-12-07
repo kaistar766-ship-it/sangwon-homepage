@@ -20,6 +20,9 @@
 <meta property="og:image" content="https://sangwon-precision.co.kr/images/hero.jpg">
 <meta property="og:url" content="https://sangwon-precision.co.kr/">
 <link rel="canonical" href="https://sangwon-precision.co.kr/">
+<link rel="alternate" hreflang="ko" href="https://sangwon-precision.co.kr/">
+<link rel="alternate" hreflang="en" href="https://sangwon-precision.co.kr/en/">
+<link rel="alternate" hreflang="x-default" href="https://sangwon-precision.co.kr/">
 <!-- 네이버 서치어드바이저 / 구글 서치 콘솔 소유 확인 태그를 받으면 이 줄 아래에 붙여 넣으세요 -->
 <meta name="naver-site-verification" content="c7bb72e6ba13b6afe6073e82babe28d6876be6f5" />
 <meta name="google-site-verification" content="h8oe1sclY0izTC6--JBdkPNdcsr3YqkkH44Jn_BCbpQ" />
@@ -355,6 +358,13 @@ section[id]{scroll-margin-top:calc(var(--header-h) - 8px)}
 }
 @media (prefers-reduced-motion:reduce){.cb-msg,.cb-panel,.cb-launch{animation:none;transition:none}}
 .sr-only{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.lang{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 12px;border:1px solid rgba(201,169,110,.4);border-radius:999px;color:rgba(255,255,255,.88);font-size:11px;font-weight:600;letter-spacing:.12em;text-decoration:none;white-space:nowrap;flex-shrink:0;transition:border-color .25s,background .25s}
+.lang:hover{border-color:var(--gold);background:rgba(201,169,110,.12);color:#fff}
+.lang:focus-visible{outline:2px solid var(--gold-2);outline-offset:3px}
+.lang svg{width:14px;height:14px;color:var(--gold)}
+@media (max-width:640px){.lang{height:34px;padding:0 9px;gap:4px;letter-spacing:.06em}.lang svg{width:12px;height:12px}.header-tools{gap:6px}.site-header .brand-en{letter-spacing:.02em}}
+@media (max-width:400px){.site-header .brand-en{font-size:8px;letter-spacing:0}}
+@media (max-width:380px){.site-header .brand-en{display:none}}
 .toast{position:fixed;left:50%;bottom:32px;z-index:95;transform:translate(-50%,16px);padding:12px 20px;background:var(--navy-900);color:#fff;font-size:14px;border:1px solid rgba(201,169,110,.45);border-radius:2px;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 
@@ -464,6 +474,7 @@ section[id]{scroll-margin-top:calc(var(--header-h) - 8px)}
       <a class="nav-cta" href="tel:0432351204"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 3.5h3l1.6 4.2-2.1 1.4a11.5 11.5 0 0 0 6.9 6.9l1.4-2.1 4.2 1.6v3a2 2 0 0 1-2 2A16.5 16.5 0 0 1 3.5 5.5a2 2 0 0 1 2-2z"/></svg>043-235-1204</a>
     </nav>
     <div class="header-tools">
+      <a class="lang" href="/en/" hreflang="en" lang="en" title="English"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3z"/></svg><span>EN</span></a>
       <button class="bgm" id="bgm" type="button" aria-pressed="true" aria-label="배경음악 끄기"><span class="bgm-eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="bgm-label">BGM ON</span></button>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="메뉴 열기"><span></span><span></span></button>
     </div>
