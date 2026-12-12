@@ -278,15 +278,20 @@ html[lang="en"] .nav{gap:28px}
 .info dd{font-size:16.5px;font-weight:500;line-height:1.6}
 .info dd small{display:block;margin-top:4px;font-size:14px;color:var(--muted);font-weight:400}
 .info dd a{border-bottom:1px solid var(--gold)}
+.info dd.near span{display:block;font-size:15px}
+.info dd.near b{font-weight:600;color:var(--gold-deep);margin-left:6px;white-space:nowrap}
 .loc-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
 .loc-actions .btn{height:50px;padding:0 22px;font-size:14.5px}
 .loc-visual{position:relative;aspect-ratio:400/320;background:var(--navy-900);overflow:hidden;border-radius:2px;box-shadow:0 30px 60px -30px rgba(10,22,40,.45)}
 .loc-visual svg.map{position:absolute;inset:0;width:100%;height:100%}
-.pin{position:absolute;left:52.5%;top:50%;width:0;height:0}
+.pin{position:absolute;left:68.5%;top:77.3%;width:0;height:0}
+.mp-road{font:600 8.5px/1 var(--sans);letter-spacing:.12em;fill:rgba(255,255,255,.35)}
+.mp-lbl text{font:600 11px/1 var(--sans);fill:#fff;paint-order:stroke;stroke:#0a1628;stroke-width:4px;stroke-linejoin:round}
+.mp-lbl .mp-d{font-weight:500;font-size:9.5px;fill:var(--gold-2)}
 .pin .dot{position:absolute;left:-7px;top:-7px;width:14px;height:14px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 5px rgba(201,169,110,.25)}
 .pin .ring{position:absolute;left:-7px;top:-7px;width:14px;height:14px;border-radius:50%;border:1px solid var(--gold);animation:ping 2.6s var(--ease) infinite}
 @keyframes ping{from{transform:scale(1);opacity:.9}to{transform:scale(5.5);opacity:0}}
-.loc-label{position:absolute;left:calc(52.5% + 22px);top:calc(50% - 30px);display:flex;align-items:center;gap:12px;padding:10px 14px;background:rgba(255,255,255,.97);color:var(--ink);border-radius:2px;box-shadow:0 12px 30px rgba(0,0,0,.25);line-height:1.35}
+.loc-label{position:absolute;left:5%;bottom:6%;display:flex;align-items:center;gap:12px;padding:10px 14px;background:rgba(255,255,255,.97);color:var(--ink);border-radius:2px;box-shadow:0 12px 30px rgba(0,0,0,.25);line-height:1.35}
 .loc-label img{width:46px;height:auto}
 .loc-label strong{display:block;font-family:var(--serif);font-size:16px;font-weight:600}
 .loc-label span{font-size:12.5px;color:var(--muted)}
@@ -473,7 +478,7 @@ html[lang="en"] .nav{gap:28px}
   .card{min-height:0}
   .card h3{margin-top:36px}
   .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
-  .loc-label{left:auto;right:6%;top:calc(50% - 84px)}
+  .loc-label{left:4%;bottom:5%;padding:8px 10px}.loc-label img{width:36px}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -730,6 +735,7 @@ html[lang="en"] .nav{gap:28px}
           <div><dt>이메일</dt><dd><a href="mailto:woori9828@naver.com">woori9828@naver.com</a></dd></div>
           <div><dt>블로그</dt><dd><a href="https://blog.naver.com/kaistar766" target="_blank" rel="noopener">blog.naver.com/kaistar766</a></dd></div>
           <div><dt>이용 안내</dt><dd>주차 가능 · 방문 접수 / 출장</dd></div>
+          <div><dt>주변 거점</dt><dd class="near"><span>청주 고속·시외버스터미널 <b>약 5km · 차로 10분</b></span><span>청주역 · SK하이닉스 청주캠퍼스 <b>약 8km · 차로 15분</b></span><span>오송역 (KTX) <b>약 12km · 차로 20분</b></span><small>교통 상황에 따라 달라질 수 있습니다.</small></dd></div>
         </dl>
         <div class="loc-actions">
           <a class="btn btn-navy" href="https://map.naver.com/p/search/%EC%B6%A9%EC%B2%AD%EB%B6%81%EB%8F%84%20%EC%B2%AD%EC%A3%BC%EC%8B%9C%20%EC%84%9C%EC%9B%90%EA%B5%AC%20%EB%82%A8%EC%9D%B4%EB%A9%B4%20%EC%82%AC%EB%8F%99%EA%B5%AC%EC%95%94%EB%A1%9C%20374" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.8-6.5-11A6.5 6.5 0 0 1 18.5 10c0 5.2-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg>네이버 지도</a>
@@ -741,10 +747,20 @@ html[lang="en"] .nav{gap:28px}
         <svg class="map" viewBox="0 0 400 320" preserveAspectRatio="xMidYMid slice">
           <defs><pattern id="grid-p" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.05)"/></pattern></defs>
           <rect width="400" height="320" fill="url(#grid-p)"/>
-          <path d="M-10 96 C 60 104 120 124 160 150" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="1.5"/>
-          <path d="M300 340 C 310 270 340 222 420 202" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="1.5"/>
-          <path d="M118 -10 C 140 80 172 128 210 160 S 262 262 250 340" fill="none" stroke="rgba(255,255,255,.2)" stroke-width="2"/>
-          <path d="M-10 232 C 80 212 150 190 210 160 S 330 90 420 70" fill="none" stroke="rgba(201,169,110,.55)" stroke-width="3"/>
+          <path d="M416.6 350.6 L69.1 15" fill="none" stroke="rgba(255,255,255,.22)" stroke-width="3"/>
+          <path d="M326.1 385 L318.8 -28.1" fill="none" stroke="rgba(255,255,255,.22)" stroke-width="3"/>
+          <text class="mp-road" transform="translate(150 98) rotate(44)">경부고속도로</text>
+          <text class="mp-road" transform="translate(328 104) rotate(89)">중부고속도로</text>
+          <g class="mp-links" fill="none" stroke="rgba(201,169,110,.5)" stroke-width="1.2" stroke-dasharray="3 4">
+            <path d="M273.9 247.3 L367.2 56.5"/><path d="M273.9 247.3 L238.7 74"/><path d="M273.9 247.3 L351 149.1"/><path d="M273.9 247.3 L45.9 174.8"/>
+          </g>
+          <g class="mp-pts" fill="#fff"><circle cx="367.2" cy="56.5" r="4"/><circle cx="238.7" cy="74" r="4"/><circle cx="351" cy="149.1" r="4"/><circle cx="45.9" cy="174.8" r="4"/></g>
+          <g class="mp-lbl">
+            <text x="357" y="50" text-anchor="end">SK하이닉스 청주캠퍼스</text><text class="mp-d" x="357" y="63" text-anchor="end">약 8km · 차로 15분</text>
+            <text x="229" y="68" text-anchor="end">청주역</text><text class="mp-d" x="229" y="81" text-anchor="end">약 8km · 차로 15분</text>
+            <text x="341" y="143" text-anchor="end">고속·시외버스터미널</text><text class="mp-d" x="341" y="156" text-anchor="end">약 5km · 차로 10분</text>
+            <text x="56" y="169">오송역 (KTX)</text><text class="mp-d" x="56" y="182">약 12km · 차로 20분</text>
+          </g>
         </svg>
         <div class="pin"><span class="ring"></span><span class="dot"></span></div>
         <div class="loc-label"><img src="images/logo.png" alt=""><div><strong>상원정밀</strong><span>사동구암로 374</span></div></div>
