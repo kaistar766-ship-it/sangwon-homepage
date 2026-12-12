@@ -232,6 +232,16 @@ html[lang="en"] .nav{gap:28px}
 @media (min-width:861px){.tabs{flex-wrap:wrap;overflow:visible}}
 
 
+/* ---------- craft band ---------- */
+.craft{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--navy-900);color:#fff}
+.craft-img{position:relative;min-height:520px;overflow:hidden}
+.craft-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.craft-text{align-self:center;padding:clamp(56px,7vw,110px) clamp(28px,6vw,96px)}
+.craft-text .title{color:#fff}
+.craft-body{margin-top:26px;max-width:470px;font-size:16.5px;line-height:1.85;color:rgba(255,255,255,.74)}
+.craft-steps{display:flex;gap:28px;margin:36px 0 0;padding:28px 0 0;list-style:none;border-top:1px solid rgba(201,169,110,.35);max-width:470px;font-size:15px;color:rgba(255,255,255,.88)}
+.craft-steps b{display:block;font:600 12px/1 var(--sans);letter-spacing:.2em;color:var(--gold);margin-bottom:8px}
+@media (max-width:860px){.craft{grid-template-columns:1fr}.craft-img{min-height:0;aspect-ratio:4/3}.craft-steps{gap:22px}}
 /* ---------- equipment ---------- */
 .equipment{background:var(--paper-2)}
 .eq-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:28px 20px;margin-top:48px}
@@ -657,6 +667,17 @@ html[lang="en"] .nav{gap:28px}
         </figure>
       </div>
       <p class="eq-note">* 표기된 사양은 제조사 기준이며, 실제 가공 범위는 부품 형상과 고정 방법에 따라 달라질 수 있습니다.</p>
+    </div>
+  </section>
+
+  <!-- ===== CRAFT ===== -->
+  <section class="craft on-dark" aria-label="현장 이야기">
+    <div class="craft-img"><img src="images/craft.jpg" alt="상원정밀 작업대 위의 도면과 줄, 스크레이퍼, 드라이버, 전동 드릴" loading="lazy" width="1100" height="1367"></div>
+    <div class="craft-text" data-reveal>
+      <p class="eyebrow">Craftsmanship <span class="ko">현장</span></p>
+      <h2 class="title">도면 한 장에서 시작해<br>손끝으로 마무리합니다</h2>
+      <p class="craft-body">도면의 치수 하나까지 꼼꼼히 확인하고, 기계로 가공한 뒤에는 줄과 공구로 모서리와 버(burr)를 직접 다듬습니다. 마지막 손질까지 책임지는 것이 상원정밀이 일하는 방식입니다.</p>
+      <ul class="craft-steps"><li><b>01</b>도면 검토</li><li><b>02</b>가공</li><li><b>03</b>사상·검수</li></ul>
     </div>
   </section>
 
