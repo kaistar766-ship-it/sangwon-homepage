@@ -689,7 +689,7 @@ html[lang="en"] .nav{gap:28px}
           <p class="eyebrow">Products <span class="ko">제품·제작 사례</span></p>
           <h2 class="title">직접 만든 제품들</h2>
         </div>
-        <p class="section-desc">가공 기계, 페인트(도장)걸이, 성형품, 환봉 가공, 반도체 장비 부품, 자동화 설비·제어, 용접 구조물, 커넥터 검사지그, 3D 프린팅, MCT 가공품까지 상원정밀의 제작 사례를 분야별로 모았습니다. 사진을 누르면 크게 볼 수 있어요.</p>
+        <p class="section-desc">가공 기계, 페인트(도장)걸이, 성형품, 환봉 가공, 반도체 장비 부품, 자동화 설비·제어, 용접 구조물, 커넥터 검사지그, 3D 프린팅까지 상원정밀의 제작 사례를 분야별로 모았습니다. 사진을 누르면 크게 볼 수 있어요.</p>
       </div>
       <div class="tabs" id="tabs" role="tablist" aria-label="제품 분야"></div>
       <p class="cat-meta" id="catMeta"></p>
@@ -811,7 +811,7 @@ html[lang="en"] .nav{gap:28px}
 
 <script>
 {
-  const G = {"cats": [{"dir": "01_machining-machine", "name": "가공-기계", "en": "Machining · Machinery", "n": 27}, {"dir": "02_paint-hanger", "name": "페인트(도장)걸이", "en": "Paint Hangers", "n": 21}, {"dir": "03_formed-parts", "name": "성형품", "en": "Formed Parts", "n": 18}, {"dir": "04_round-bar", "name": "가공-환봉", "en": "Round Bar Work", "n": 16}, {"dir": "05_semiconductor-parts", "name": "반도체 장비 부품", "en": "Semiconductor Equipment Parts", "n": 12}, {"dir": "06_electrical-control", "name": "자동화 설비·제어", "en": "Automation & Control", "n": 6}, {"dir": "07_welded-structures", "name": "용접구조물", "en": "Welded Structures", "n": 15}, {"dir": "08_inspection-jig", "name": "검사구(컨넥터)", "en": "Inspection Jigs", "n": 10}, {"dir": "09_3d-printing", "name": "3D 프린팅", "en": "3D Printing", "n": 1}, {"dir": "10_mct-machining", "name": "MCT 가공품", "en": "MCT Machined Parts", "n": 4}]};
+  const G = {"cats": [{"dir": "01_machining-machine", "name": "가공-기계", "en": "Machining · Machinery", "n": 31}, {"dir": "02_paint-hanger", "name": "페인트(도장)걸이", "en": "Paint Hangers", "n": 21}, {"dir": "03_formed-parts", "name": "성형품", "en": "Formed Parts", "n": 18}, {"dir": "04_round-bar", "name": "가공-환봉", "en": "Round Bar Work", "n": 16}, {"dir": "05_semiconductor-parts", "name": "반도체 장비 부품", "en": "Semiconductor Equipment Parts", "n": 12}, {"dir": "06_electrical-control", "name": "자동화 설비·제어", "en": "Automation & Control", "n": 6}, {"dir": "07_welded-structures", "name": "용접구조물", "en": "Welded Structures", "n": 15}, {"dir": "08_inspection-jig", "name": "검사구(컨넥터)", "en": "Inspection Jigs", "n": 10}, {"dir": "09_3d-printing", "name": "3D 프린팅", "en": "3D Printing", "n": 1}]};
   const pad = n => String(n).padStart(2, '0');
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 
@@ -1014,7 +1014,7 @@ html[lang="en"] .nav{gap:28px}
     weld: { q: '특수용접', k: ['용접', '알루미늄', '동', '구리', '스텐', '스테인리스', '제관', '판금', '프레임', '구조물'],
       a: '제관용접과 정밀 판금으로 설비 프레임, 대차, 랙 같은 <strong>용접 구조물</strong>을 만듭니다.\n용접이 까다로운 <strong>알루미늄·동 특수용접</strong>도 합니다.', acts: '<a href="#products" data-close data-cat="07">용접 구조물 사진</a>' + TEL.replace('<a ', '<a class="alt" ') },
     mct: { q: 'MCT·부품 가공', k: ['mct', 'cnc', '가공', '머시닝', '부품', '반도체', '금형', '절삭', '밀링'],
-      a: '<strong>MCT(머시닝센터)</strong>로 부품을 정밀하게 가공합니다.\n금형, 치공구 판, 반도체 장비 부품 등의 가공 사례가 있습니다.', acts: '<a href="#products" data-close data-cat="05">반도체 장비 부품 사진</a><a class="alt" href="#products" data-close data-cat="10">MCT 가공품 사진</a>' },
+      a: '<strong>MCT(머시닝센터)</strong>로 부품을 정밀하게 가공합니다.\n금형, 치공구 판, 반도체 장비 부품 등의 가공 사례가 있습니다.', acts: '<a href="#products" data-close data-cat="05">반도체 장비 부품 사진</a><a class="alt" href="#products" data-close data-cat="01">가공 사례 사진</a>' },
     about: { q: '회사 소개', k: ['회사', '소개', '설립', '역사', '연혁', '대표', '언제부터', '경력'],
       a: '상원정밀은 <strong>2005년</strong>에 설립됐고, 2015년 지금의 청주 남이면 구암리로 본사 공장을 옮겼습니다.\n각 분야에서 오래 일한 기술진이 직접 설계하고 제작합니다.', acts: '<a href="/sangwon-precision-company-profile.pdf" download>회사소개서 PDF</a><a class="alt" href="#about" data-close>회사소개 보기</a><a class="alt" href="https://blog.naver.com/kaistar766" target="_blank" rel="noopener">블로그</a>' },
     contact: { q: '연락처', k: ['연락', '전화', '번호', '팩스', 'fax', '이메일', '메일', '카톡', '카카오'],
