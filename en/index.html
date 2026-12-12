@@ -228,6 +228,7 @@ html[lang="en"] .nav{gap:28px}
 .tile:hover img{transform:scale(1.05)}
 .tile:hover::after{opacity:1}
 .more{display:flex;margin:30px auto 0}
+.more[hidden]{display:none}
 
 @media (min-width:861px){.tabs{flex-wrap:wrap;overflow:visible}}
 
@@ -668,7 +669,7 @@ html[lang="en"] .nav{gap:28px}
           <p class="eyebrow">Products</p>
           <h2 class="title">What we have built</h2>
         </div>
-        <p class="section-desc">Machined parts, paint hangers, formed parts, round bar work, semiconductor equipment parts, automation and control, welded structures and connector inspection jigs — our work by category. Tap a photo to enlarge it.</p>
+        <p class="section-desc">Machined parts, paint hangers, formed parts, round bar work, semiconductor equipment parts, automation and control, welded structures, connector inspection jigs, 3D printing and MCT machined parts — our work by category. Tap a photo to enlarge it.</p>
       </div>
       <div class="tabs" id="tabs" role="tablist" aria-label="Product categories"></div>
       <p class="cat-meta" id="catMeta"></p>
@@ -790,7 +791,7 @@ html[lang="en"] .nav{gap:28px}
 
 <script>
 {
-  const G = {"cats": [{"dir": "01_machining-machine", "name": "Machining · Machinery", "en": "", "n": 27}, {"dir": "02_paint-hanger", "name": "Paint Hangers", "en": "", "n": 21}, {"dir": "03_formed-parts", "name": "Formed Parts", "en": "", "n": 18}, {"dir": "04_round-bar", "name": "Round Bar Work", "en": "", "n": 16}, {"dir": "05_semiconductor-parts", "name": "Semiconductor Equipment Parts", "en": "", "n": 12}, {"dir": "06_electrical-control", "name": "Automation & Control", "en": "", "n": 6}, {"dir": "07_welded-structures", "name": "Welded Structures", "en": "", "n": 15}, {"dir": "08_inspection-jig", "name": "Inspection Jigs", "en": "", "n": 10}, {"dir": "09_3d-printing", "name": "3D Printing", "en": "", "n": 1}]};
+  const G = {"cats": [{"dir": "01_machining-machine", "name": "Machining · Machinery", "en": "", "n": 27}, {"dir": "02_paint-hanger", "name": "Paint Hangers", "en": "", "n": 21}, {"dir": "03_formed-parts", "name": "Formed Parts", "en": "", "n": 18}, {"dir": "04_round-bar", "name": "Round Bar Work", "en": "", "n": 16}, {"dir": "05_semiconductor-parts", "name": "Semiconductor Equipment Parts", "en": "", "n": 12}, {"dir": "06_electrical-control", "name": "Automation & Control", "en": "", "n": 6}, {"dir": "07_welded-structures", "name": "Welded Structures", "en": "", "n": 15}, {"dir": "08_inspection-jig", "name": "Inspection Jigs", "en": "", "n": 10}, {"dir": "09_3d-printing", "name": "3D Printing", "en": "", "n": 1}, {"dir": "10_mct-machining", "name": "MCT Machined Parts", "en": "", "n": 4}]};
   const pad = n => String(n).padStart(2, '0');
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 
@@ -991,7 +992,7 @@ html[lang="en"] .nav{gap:28px}
     weld: { q: 'Welding', k: ['weld', 'aluminum', 'aluminium', 'copper', 'stainless', 'sheet metal', 'frame', 'structure', 'fabricat'],
       a: 'We build <strong>welded structures</strong> such as equipment frames, carts and racks with fabrication welding and precision sheet metal.\nWe also weld difficult materials: <strong>aluminum and copper</strong>.', acts: '<a href="#products" data-close data-cat="07">Welded structure photos</a>' + TEL.replace('<a ', '<a class="alt" ') },
     mct: { q: 'MCT machining', k: ['mct', 'cnc', 'machining', 'milling', 'parts', 'semiconductor', 'mold', 'precision'],
-      a: 'We machine parts precisely on our <strong>machining centers (MCT)</strong>.\nExamples include molds, fixture plates and semiconductor equipment parts.', acts: '<a href="#products" data-close data-cat="05">Semiconductor parts photos</a><a class="alt" href="#products" data-close data-cat="01">Machining photos</a>' },
+      a: 'We machine parts precisely on our <strong>machining centers (MCT)</strong>.\nExamples include molds, fixture plates and semiconductor equipment parts.', acts: '<a href="#products" data-close data-cat="05">Semiconductor parts photos</a><a class="alt" href="#products" data-close data-cat="10">MCT machined parts</a>' },
     about: { q: 'About us', k: ['about', 'company', 'history', 'founded', 'since', 'who', 'experience'],
       a: 'Sangwon Precision Machinery was founded in <strong>2005</strong> and moved to its current factory in Nami-myeon, Cheongju in 2015.\nOur experienced team designs and builds every job.', acts: '<a href="/sangwon-precision-company-profile-en.pdf" download>Company profile (PDF)</a><a class="alt" href="#about" data-close>About us</a><a class="alt" href="https://blog.naver.com/kaistar766" target="_blank" rel="noopener">Blog (Korean)</a>' },
     contact: { q: 'Contact', k: ['contact', 'phone', 'call', 'number', 'fax', 'email', 'mail'],
