@@ -244,7 +244,7 @@ html[lang="en"] .nav{gap:28px}
 @media (max-width:860px){.craft{grid-template-columns:1fr}.craft-img{min-height:0;aspect-ratio:4/3}.craft-steps{gap:22px}}
 /* ---------- equipment ---------- */
 .equipment{background:var(--paper-2)}
-.eq-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:28px 20px;margin-top:48px}
+.eq-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px 20px;margin-top:48px}
 .eq{margin:0}
 .eq-img{display:block;width:100%;padding:0;border:0;background:#ddd;aspect-ratio:1;overflow:hidden;cursor:zoom-in}
 .eq-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s var(--ease)}
@@ -255,7 +255,7 @@ html[lang="en"] .nav{gap:28px}
 .eq span{display:block;font-size:13px;color:var(--muted);margin-top:3px}
 .eq em{display:block;font-style:normal;font-size:12.5px;color:var(--gold-deep);margin-top:5px;font-weight:600}
 .eq-note{margin-top:36px;font-size:13px;color:var(--muted)}
-@media (max-width:1100px){.eq-grid{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:900px){.eq-grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:640px){.eq-grid{grid-template-columns:repeat(2,1fr);gap:22px 14px;margin-top:32px}.eq strong{font-size:15px}.eq span{font-size:12px}.eq em{font-size:11.5px}}
 /* ---------- cta (photo band) ---------- */
 .cta{position:relative;background:var(--navy-900) url("images/mct.jpg") 70% 50%/cover no-repeat;color:#fff;padding:clamp(72px,9vw,120px) 0;overflow:hidden}
@@ -626,7 +626,7 @@ html[lang="en"] .nav{gap:28px}
       </div>
       <div class="eq-grid" id="eqGrid">
         <figure class="eq" data-reveal>
-          <button class="eq-img" type="button" data-i="0" aria-label="머시닝센터 (MCT) 사진 크게 보기"><img src="images/equipment/mct_t.jpg" data-full="images/equipment/mct.jpg" data-more="images/equipment/mct2.jpg" alt="상원정밀 보유 설비 머시닝센터 (MCT) DOOSAN Mynx 7500" loading="lazy" width="560" height="560"></button>
+          <button class="eq-img" type="button" data-i="0" aria-label="머시닝센터 (MCT) 사진 크게 보기"><img src="images/equipment/mct_t.jpg" data-full="images/equipment/mct.jpg" data-more="images/equipment/mct2.jpg" alt="상원정밀 보유 설비 머시닝센터 (MCT) DOOSAN Mynx 7500 · 2대" loading="lazy" width="560" height="560"></button>
           <figcaption><strong>머시닝센터 (MCT)</strong><span>DOOSAN Mynx 7500 · 2대</span><em>이송 X 1,525 · Y 762 · Z 625 mm</em></figcaption>
         </figure>
         <figure class="eq" data-reveal>
@@ -642,27 +642,51 @@ html[lang="en"] .nav{gap:28px}
           <figcaption><strong>범용 선반</strong><span>HWACHEON</span></figcaption>
         </figure>
         <figure class="eq" data-reveal>
-          <button class="eq-img" type="button" data-i="4" aria-label="유압 프레스 사진 크게 보기"><img src="images/equipment/hpress_t.jpg" data-full="images/equipment/hpress.jpg" alt="상원정밀 보유 설비 유압 프레스 현대기전 H.Y.D PRESS" loading="lazy" width="560" height="560"></button>
+          <button class="eq-img" type="button" data-i="4" aria-label="범용 선반 사진 크게 보기"><img src="images/equipment/lathe2_t.jpg" data-full="images/equipment/lathe2.jpg" alt="상원정밀 보유 설비 범용 선반 HWACHEON" loading="lazy" width="560" height="560"></button>
+          <figcaption><strong>범용 선반</strong><span>HWACHEON</span></figcaption>
+        </figure>
+        <figure class="eq" data-reveal>
+          <button class="eq-img" type="button" data-i="5" aria-label="유압 프레스 사진 크게 보기"><img src="images/equipment/hpress_t.jpg" data-full="images/equipment/hpress.jpg" alt="상원정밀 보유 설비 유압 프레스 현대기전 H.Y.D PRESS" loading="lazy" width="560" height="560"></button>
           <figcaption><strong>유압 프레스</strong><span>현대기전 H.Y.D PRESS</span></figcaption>
         </figure>
         <figure class="eq" data-reveal>
-          <button class="eq-img" type="button" data-i="5" aria-label="크랭크 프레스 사진 크게 보기"><img src="images/equipment/press_t.jpg" data-full="images/equipment/press.jpg" alt="상원정밀 보유 설비 크랭크 프레스 판재 펀칭·성형" loading="lazy" width="560" height="560"></button>
+          <button class="eq-img" type="button" data-i="6" aria-label="크랭크 프레스 사진 크게 보기"><img src="images/equipment/press_t.jpg" data-full="images/equipment/press.jpg" alt="상원정밀 보유 설비 크랭크 프레스 판재 펀칭·성형" loading="lazy" width="560" height="560"></button>
           <figcaption><strong>크랭크 프레스</strong><span>판재 펀칭·성형</span></figcaption>
         </figure>
         <figure class="eq" data-reveal>
-          <button class="eq-img" type="button" data-i="6" aria-label="수직 밴드쏘 사진 크게 보기"><img src="images/equipment/vband_t.jpg" data-full="images/equipment/vband.jpg" alt="상원정밀 보유 설비 수직 밴드쏘 DAESE DV-450" loading="lazy" width="560" height="560"></button>
+          <button class="eq-img" type="button" data-i="7" aria-label="소형 크랭크 프레스 사진 크게 보기"><img src="images/equipment/press2_t.jpg" data-full="images/equipment/press2.jpg" alt="상원정밀 보유 설비 소형 크랭크 프레스 소형 부품 펀칭·성형" loading="lazy" width="560" height="560"></button>
+          <figcaption><strong>소형 크랭크 프레스</strong><span>소형 부품 펀칭·성형</span></figcaption>
+        </figure>
+        <figure class="eq" data-reveal>
+          <button class="eq-img" type="button" data-i="8" aria-label="수직 밴드쏘 사진 크게 보기"><img src="images/equipment/vband_t.jpg" data-full="images/equipment/vband.jpg" alt="상원정밀 보유 설비 수직 밴드쏘 DAESE DV-450" loading="lazy" width="560" height="560"></button>
           <figcaption><strong>수직 밴드쏘</strong><span>DAESE DV-450</span></figcaption>
         </figure>
         <figure class="eq" data-reveal>
-          <button class="eq-img" type="button" data-i="7" aria-label="금속 밴드쏘 사진 크게 보기"><img src="images/equipment/band_t.jpg" data-full="images/equipment/band.jpg" alt="상원정밀 보유 설비 금속 밴드쏘 PALDO BS-280G" loading="lazy" width="560" height="560"></button>
+          <button class="eq-img" type="button" data-i="9" aria-label="금속 밴드쏘 사진 크게 보기"><img src="images/equipment/band_t.jpg" data-full="images/equipment/band.jpg" alt="상원정밀 보유 설비 금속 밴드쏘 PALDO BS-280G" loading="lazy" width="560" height="560"></button>
           <figcaption><strong>금속 밴드쏘</strong><span>PALDO BS-280G</span></figcaption>
         </figure>
         <figure class="eq" data-reveal>
-          <button class="eq-img" type="button" data-i="8" aria-label="드릴링 머신 사진 크게 보기"><img src="images/equipment/drill_t.jpg" data-full="images/equipment/drill.jpg" alt="상원정밀 보유 설비 드릴링 머신 구멍 가공·탭 작업" loading="lazy" width="560" height="560"></button>
+          <button class="eq-img" type="button" data-i="10" aria-label="고속 절단기 사진 크게 보기"><img src="images/equipment/cutoff_t.jpg" data-full="images/equipment/cutoff.jpg" alt="상원정밀 보유 설비 고속 절단기 BOSCH" loading="lazy" width="560" height="560"></button>
+          <figcaption><strong>고속 절단기</strong><span>BOSCH</span></figcaption>
+        </figure>
+        <figure class="eq" data-reveal>
+          <button class="eq-img" type="button" data-i="11" aria-label="금속 절단기 사진 크게 보기"><img src="images/equipment/femi_t.jpg" data-full="images/equipment/femi.jpg" alt="상원정밀 보유 설비 금속 절단기 FEMI" loading="lazy" width="560" height="560"></button>
+          <figcaption><strong>금속 절단기</strong><span>FEMI</span></figcaption>
+        </figure>
+        <figure class="eq" data-reveal>
+          <button class="eq-img" type="button" data-i="12" aria-label="레일식 절단 지그 사진 크게 보기"><img src="images/equipment/railjig_t.jpg" data-full="images/equipment/railjig.jpg" alt="상원정밀 보유 설비 레일식 절단 지그 그라인더 직선 절단" loading="lazy" width="560" height="560"></button>
+          <figcaption><strong>레일식 절단 지그</strong><span>그라인더 직선 절단</span></figcaption>
+        </figure>
+        <figure class="eq" data-reveal>
+          <button class="eq-img" type="button" data-i="13" aria-label="드릴링 머신 사진 크게 보기"><img src="images/equipment/drill_t.jpg" data-full="images/equipment/drill.jpg" alt="상원정밀 보유 설비 드릴링 머신 구멍 가공·탭 작업" loading="lazy" width="560" height="560"></button>
           <figcaption><strong>드릴링 머신</strong><span>구멍 가공·탭 작업</span></figcaption>
         </figure>
         <figure class="eq" data-reveal>
-          <button class="eq-img" type="button" data-i="9" aria-label="대형 3D 프린터 사진 크게 보기"><img src="images/equipment/printer_t.jpg" data-full="images/equipment/printer.jpg" alt="상원정밀 보유 설비 대형 3D 프린터 대형 부품·시제품 출력" loading="lazy" width="560" height="560"></button>
+          <button class="eq-img" type="button" data-i="14" aria-label="드릴링 머신 사진 크게 보기"><img src="images/equipment/drill2_t.jpg" data-full="images/equipment/drill2.jpg" alt="상원정밀 보유 설비 드릴링 머신 구멍 가공·탭 작업" loading="lazy" width="560" height="560"></button>
+          <figcaption><strong>드릴링 머신</strong><span>구멍 가공·탭 작업</span></figcaption>
+        </figure>
+        <figure class="eq" data-reveal>
+          <button class="eq-img" type="button" data-i="15" aria-label="대형 3D 프린터 사진 크게 보기"><img src="images/equipment/printer_t.jpg" data-full="images/equipment/printer.jpg" alt="상원정밀 보유 설비 대형 3D 프린터 대형 부품·시제품 출력" loading="lazy" width="560" height="560"></button>
           <figcaption><strong>대형 3D 프린터</strong><span>대형 부품·시제품 출력</span></figcaption>
         </figure>
       </div>
@@ -1008,7 +1032,7 @@ html[lang="en"] .nav{gap:28px}
     biz: { q: '제작 분야', k: ['자동화', '분야', '사업', '무엇', '뭐', '만드', '제작', '가능', '할 수', '하나요', '취급'],
       a: '상원정밀은 이런 일을 합니다.\n\n· 자동화 기계·기구 설계제작\n· 금형 및 치공구(지그) 제작\n· 제관용접 · 정밀 판금\n· MCT(머시닝센터) 가공\n· 특수용접 (알루미늄·동)\n· 산업용 기계 제조·판매', acts: '<a href="#business" data-close>사업분야 보기</a><a class="alt" href="#products" data-close>제작 사례 사진</a>' },
     equip: { q: '보유 설비', k: ['설비', '장비', '보유', '선반', '밀링', '프레스', '밴드쏘', '3d', '프린터', '머시닝센터'],
-      a: '공장에 이런 설비를 갖추고 직접 가공합니다.\n\n· 머시닝센터(MCT) DOOSAN Mynx 7500 2대\n· CNC 선반 DN Solutions PUMA DNT2600\n· 범용 밀링·선반 (화천)\n· 유압·크랭크 프레스\n· 밴드쏘 등 절단 설비, 드릴링 머신\n· 대형 3D 프린터', acts: '<a href="#equipment" data-close>설비 사진 보기</a>' },
+      a: '공장에 이런 설비를 갖추고 직접 가공합니다.\n\n· 머시닝센터(MCT) DOOSAN Mynx 7500 2대\n· CNC 선반 DN Solutions PUMA DNT2600\n· 범용 밀링·선반 (화천)\n· 유압·크랭크 프레스\n· 밴드쏘·고속 절단기 등 절단 설비, 드릴링 머신\n· 대형 3D 프린터', acts: '<a href="#equipment" data-close>설비 사진 보기</a>' },
     jig: { q: '지그·치공구', k: ['지그', '치공구', '검사', '검사구', '커넥터', '픽스처', 'jig'],
       a: '<strong>지그·치공구</strong>를 설계부터 제작까지 합니다.\n생산용 지그, 가공용 치공구, 커넥터 검사지그(검사구) 등 제작 사례가 있습니다.', acts: '<a href="#products" data-close data-cat="08">검사구 사진 보기</a>' + TEL.replace('<a ', '<a class="alt" ') },
     weld: { q: '특수용접', k: ['용접', '알루미늄', '동', '구리', '스텐', '스테인리스', '제관', '판금', '프레임', '구조물'],
