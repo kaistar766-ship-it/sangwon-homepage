@@ -627,8 +627,8 @@ html[lang="en"] .nav{gap:28px}
       </div>
       <div class="eq-grid" id="eqGrid">
         <figure class="eq" data-reveal>
-          <button class="eq-img" type="button" data-i="0" aria-label="View larger photo: Machining center (MCT)"><img src="/images/equipment/mct_t.jpg" data-full="images/equipment/mct.jpg" alt="Sangwon Precision equipment: Machining center (MCT) DOOSAN Mynx 7500" loading="lazy" width="560" height="560"></button>
-          <figcaption><strong>Machining center (MCT)</strong><span>DOOSAN Mynx 7500</span><em>Travel X 1,525 · Y 762 · Z 625 mm</em></figcaption>
+          <button class="eq-img" type="button" data-i="0" aria-label="View larger photo: Machining center (MCT)"><img src="/images/equipment/mct_t.jpg" data-full="images/equipment/mct.jpg" data-more="images/equipment/mct2.jpg" alt="Sangwon Precision equipment: Machining center (MCT) DOOSAN Mynx 7500" loading="lazy" width="560" height="560"></button>
+          <figcaption><strong>Machining center (MCT)</strong><span>DOOSAN Mynx 7500 × 2</span><em>Travel X 1,525 · Y 762 · Z 625 mm</em></figcaption>
         </figure>
         <figure class="eq" data-reveal>
           <button class="eq-img" type="button" data-i="1" aria-label="View larger photo: CNC lathe"><img src="/images/equipment/cnc_t.jpg" data-full="images/equipment/cnc.jpg" alt="Sangwon Precision equipment: CNC lathe DN Solutions PUMA DNT2600" loading="lazy" width="560" height="560"></button>
@@ -900,8 +900,9 @@ html[lang="en"] .nav{gap:28px}
   /* equipment lightbox */
   const eqGrid = document.getElementById('eqGrid');
   if (eqGrid) {
-    const eqList = Array.from(eqGrid.querySelectorAll('.eq')).map(f => ({src: f.querySelector('img').dataset.full, cap: f.querySelector('figcaption').innerText.replace(/\n+/g, ' · ')}));
-    eqGrid.addEventListener('click', e => { const b = e.target.closest('.eq-img'); if (b) openLB(eqList, +b.dataset.i, b); });
+    const eqList = [], eqStart = [];
+    eqGrid.querySelectorAll('.eq').forEach(f => { const im = f.querySelector('img'), cap = f.querySelector('figcaption').innerText.replace(/\n+/g, ' · '); eqStart.push(eqList.length); eqList.push({src: im.dataset.full, cap}); if (im.dataset.more) im.dataset.more.split(',').forEach(src => eqList.push({src, cap})); });
+    eqGrid.addEventListener('click', e => { const b = e.target.closest('.eq-img'); if (b) openLB(eqList, eqStart[+b.dataset.i], b); });
   }
 
   /* back to top (works even where smooth anchor scrolling is unreliable) */
@@ -1000,7 +1001,7 @@ html[lang="en"] .nav{gap:28px}
     biz: { q: 'What we do', k: ['automat', 'what', 'service', 'business', 'capab', 'make', 'build', 'produce', 'do you'],
       a: 'Our work:\n\n· Automated machine and fixture design and build\n· Molds, jigs and fixtures\n· Fabrication welding and precision sheet metal\n· MCT (machining center) machining\n· Special welding of aluminum and copper\n· Industrial machinery manufacturing and sales', acts: '<a href="#business" data-close>See our business</a><a class="alt" href="#products" data-close>Product photos</a>' },
     equip: { q: 'Equipment', k: ['equipment', 'machine', 'lathe', 'mill', 'press', 'saw', '3d', 'printer', 'doosan', 'facility', 'facilities'],
-      a: 'Machines on our shop floor:\n\n· Machining center (MCT) DOOSAN Mynx 7500\n· CNC lathe DN Solutions PUMA DNT2600\n· Manual milling machine and lathe (Hwacheon)\n· Hydraulic and crank presses\n· Band saws, cut-off saws and drill presses\n· Large-format 3D printer', acts: '<a href="#equipment" data-close>See equipment photos</a>' },
+      a: 'Machines on our shop floor:\n\n· Two machining centers (MCT), DOOSAN Mynx 7500\n· CNC lathe DN Solutions PUMA DNT2600\n· Manual milling machine and lathe (Hwacheon)\n· Hydraulic and crank presses\n· Band saws, cut-off saws and drill presses\n· Large-format 3D printer', acts: '<a href="#equipment" data-close>See equipment photos</a>' },
     hours: { q: 'Hours', k: ['hour', 'open', 'time', 'weekend', 'saturday', 'sunday', 'holiday', 'when'],
       a: 'We are open <strong>weekdays 08:30 – 17:30</strong> Korea time (KST, UTC+9).\nFor weekend or holiday visits, please contact us in advance.', acts: TEL },
     loc: { q: 'Location', k: ['where', 'address', 'location', 'map', 'direction', 'find', 'navigation', 'taxi'],

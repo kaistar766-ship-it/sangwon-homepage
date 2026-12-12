@@ -626,8 +626,8 @@ html[lang="en"] .nav{gap:28px}
       </div>
       <div class="eq-grid" id="eqGrid">
         <figure class="eq" data-reveal>
-          <button class="eq-img" type="button" data-i="0" aria-label="머시닝센터 (MCT) 사진 크게 보기"><img src="images/equipment/mct_t.jpg" data-full="images/equipment/mct.jpg" alt="상원정밀 보유 설비 머시닝센터 (MCT) DOOSAN Mynx 7500" loading="lazy" width="560" height="560"></button>
-          <figcaption><strong>머시닝센터 (MCT)</strong><span>DOOSAN Mynx 7500</span><em>이송 X 1,525 · Y 762 · Z 625 mm</em></figcaption>
+          <button class="eq-img" type="button" data-i="0" aria-label="머시닝센터 (MCT) 사진 크게 보기"><img src="images/equipment/mct_t.jpg" data-full="images/equipment/mct.jpg" data-more="images/equipment/mct2.jpg" alt="상원정밀 보유 설비 머시닝센터 (MCT) DOOSAN Mynx 7500" loading="lazy" width="560" height="560"></button>
+          <figcaption><strong>머시닝센터 (MCT)</strong><span>DOOSAN Mynx 7500 · 2대</span><em>이송 X 1,525 · Y 762 · Z 625 mm</em></figcaption>
         </figure>
         <figure class="eq" data-reveal>
           <button class="eq-img" type="button" data-i="1" aria-label="CNC 선반 사진 크게 보기"><img src="images/equipment/cnc_t.jpg" data-full="images/equipment/cnc.jpg" alt="상원정밀 보유 설비 CNC 선반 DN Solutions PUMA DNT2600" loading="lazy" width="560" height="560"></button>
@@ -899,8 +899,9 @@ html[lang="en"] .nav{gap:28px}
   /* equipment lightbox */
   const eqGrid = document.getElementById('eqGrid');
   if (eqGrid) {
-    const eqList = Array.from(eqGrid.querySelectorAll('.eq')).map(f => ({src: f.querySelector('img').dataset.full, cap: f.querySelector('figcaption').innerText.replace(/\n+/g, ' · ')}));
-    eqGrid.addEventListener('click', e => { const b = e.target.closest('.eq-img'); if (b) openLB(eqList, +b.dataset.i, b); });
+    const eqList = [], eqStart = [];
+    eqGrid.querySelectorAll('.eq').forEach(f => { const im = f.querySelector('img'), cap = f.querySelector('figcaption').innerText.replace(/\n+/g, ' · '); eqStart.push(eqList.length); eqList.push({src: im.dataset.full, cap}); if (im.dataset.more) im.dataset.more.split(',').forEach(src => eqList.push({src, cap})); });
+    eqGrid.addEventListener('click', e => { const b = e.target.closest('.eq-img'); if (b) openLB(eqList, eqStart[+b.dataset.i], b); });
   }
 
   /* back to top (works even where smooth anchor scrolling is unreliable) */
@@ -1007,7 +1008,7 @@ html[lang="en"] .nav{gap:28px}
     biz: { q: '제작 분야', k: ['자동화', '분야', '사업', '무엇', '뭐', '만드', '제작', '가능', '할 수', '하나요', '취급'],
       a: '상원정밀은 이런 일을 합니다.\n\n· 자동화 기계·기구 설계제작\n· 금형 및 치공구(지그) 제작\n· 제관용접 · 정밀 판금\n· MCT(머시닝센터) 가공\n· 특수용접 (알루미늄·동)\n· 산업용 기계 제조·판매', acts: '<a href="#business" data-close>사업분야 보기</a><a class="alt" href="#products" data-close>제작 사례 사진</a>' },
     equip: { q: '보유 설비', k: ['설비', '장비', '보유', '선반', '밀링', '프레스', '밴드쏘', '3d', '프린터', '머시닝센터'],
-      a: '공장에 이런 설비를 갖추고 직접 가공합니다.\n\n· 머시닝센터(MCT) DOOSAN Mynx 7500\n· CNC 선반 DN Solutions PUMA DNT2600\n· 범용 밀링·선반 (화천)\n· 유압·크랭크 프레스\n· 밴드쏘 등 절단 설비, 드릴링 머신\n· 대형 3D 프린터', acts: '<a href="#equipment" data-close>설비 사진 보기</a>' },
+      a: '공장에 이런 설비를 갖추고 직접 가공합니다.\n\n· 머시닝센터(MCT) DOOSAN Mynx 7500 2대\n· CNC 선반 DN Solutions PUMA DNT2600\n· 범용 밀링·선반 (화천)\n· 유압·크랭크 프레스\n· 밴드쏘 등 절단 설비, 드릴링 머신\n· 대형 3D 프린터', acts: '<a href="#equipment" data-close>설비 사진 보기</a>' },
     jig: { q: '지그·치공구', k: ['지그', '치공구', '검사', '검사구', '커넥터', '픽스처', 'jig'],
       a: '<strong>지그·치공구</strong>를 설계부터 제작까지 합니다.\n생산용 지그, 가공용 치공구, 커넥터 검사지그(검사구) 등 제작 사례가 있습니다.', acts: '<a href="#products" data-close data-cat="08">검사구 사진 보기</a>' + TEL.replace('<a ', '<a class="alt" ') },
     weld: { q: '특수용접', k: ['용접', '알루미늄', '동', '구리', '스텐', '스테인리스', '제관', '판금', '프레임', '구조물'],
